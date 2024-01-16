@@ -1,0 +1,1 @@
+beginning of QA guidelines
