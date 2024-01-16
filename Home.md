@@ -2,7 +2,7 @@
 This wiki is for WordFor, a webapp dedicated to providing current and culturally-aware language translations. We strive to deliver dynamic, in-depth translations for multi-lingual speakers.
 
 # Setup
-## Make sure you have the correct packages installed
+## Installing Packages
 1. Install HomeBrew. In your terminal, run the following command:
 > `/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"`
 2. Install node:
