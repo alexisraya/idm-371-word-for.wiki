@@ -9,9 +9,8 @@ This wiki is for WordFor, a webapp dedicated to providing current and culturally
 > `brew install node`
 3. Clone the repo:
 > `git clone https://github.com/alexisraya/idm-371-word-for.git`
-4. Using the terminal, navigate to where you places the repo within your computer. Run the following
-> `npm init -y`
-
-> `npm i express`
+4. Using the terminal, navigate to where you places the repo within your computer. Run the following command:
+> `npm install`
 
 From here you should be ready to run the webapp!
+To run the webapp locally, run this command in your terminal: `npm run dev`
