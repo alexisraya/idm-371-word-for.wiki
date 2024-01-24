@@ -4,7 +4,7 @@ The provided guidelines will ensure that we follow the same best practices and d
 # Adding to the Repo
 When contributing to the repository in any way, be sure to follow these steps to limit any unforeseen bugs, conflicts, or production issues:
 1. Create a branch. Title this branch with a description of what you're working on. For example, if you were working on the navbar, you might title it "Nav-Bar-Feature"
-2. Once you are completed with your branch, DO NOT MERGE THE BRANCH INTO MAIN. Instead, create a merge request. This will allow other developers to review your code, ensure it follows our guidelines, and double check your work. Please notify others when your merge request is ready. In the merge request, be sure to follow the merge request template and add a description of any changes you made.
+2. Once you are completed with your branch, DO NOT MERGE THE BRANCH INTO MAIN. Instead, create a pull/merge request. This will allow other developers to review your code, ensure it follows our guidelines, and double check your work. Please notify others when your merge request is ready. In the merge request, be sure to follow the merge request template and add a description of any changes you made.
 3. You can merge your branch into main only once your merge request is approved.
 
 # Creating Components
