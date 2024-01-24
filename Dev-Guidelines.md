@@ -1,6 +1,12 @@
 # Intro
 The provided guidelines will ensure that we follow the same best practices and develop clean, consistent code.
 
+# Adding to the Repo
+When contributing to the repository in any way, be sure to follow these steps to limit any unforeseen bugs, conflicts, or production issues:
+1. Create a branch. Title this branch with a description of what you're working on. For example, if you were working on the navbar, you might title it "Nav-Bar-Feature"
+2. Once you are completed with your branch, DO NOT MERGE THE BRANCH INTO MAIN. Instead, create a merge request. This will allow other developers to review your code, ensure it follows our guidelines, and double check your work. Please notify others when your merge request is ready. In the merge request, be sure to follow the merge request template and add a description of any changes you made.
+3. You can merge your branch into main only once your merge request is approved.
+
 # Creating Components
 We are developing components atomically. This means that when creating a new component, consider the atoms, molecules, etc. that create the component. In using this method, we also want to make sure that our components are dynamic and can be repurposed and re-utilized in multiple ways. For example, we may have a input field for a search function and also to inputting a word to translate. Think about how we can create one component that can fit the needs of both features. Don't re-invent the wheel if the tools are already made!
 
