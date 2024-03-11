@@ -1,5 +1,5 @@
-_For our beta, we are focused on functionality over style and design._
-Our beta project will be defined as follows:
+_For our alpha, we are focused on functionality over style and design._
+Our alpha project will be defined as follows:
 
 **Required**
 
@@ -12,7 +12,7 @@ Our beta project will be defined as follows:
 
 **Not Required**
 
-- 1:1 accuracy with the designs. We are more focussed on the core functionality rather than the styling at this time.
+- 1:1 accuracy with the designs. We are more focused on the core functionality rather than the styling at this time.
 - Responsiveness
 - Feedback modal functionality
 - Filtering for the bookmark page
